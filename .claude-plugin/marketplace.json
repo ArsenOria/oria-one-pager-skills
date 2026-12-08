@@ -1,0 +1,14 @@
+{
+  "name": "oria-one-pager",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-one-pager",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Build an evidence-linked decision one-pager and check its readiness for review."
+    }
+  ]
+}

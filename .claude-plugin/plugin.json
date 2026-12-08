@@ -1,0 +1,10 @@
+{
+  "name": "oria-one-pager",
+  "description": "Build an evidence-linked decision one-pager and check its readiness for review.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/oria-one-pager-skills"
+}

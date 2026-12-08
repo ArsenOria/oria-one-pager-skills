@@ -1,0 +1,54 @@
+{
+  "project": "Library pickup pilot",
+  "objective": "Test whether evening pickup makes reserved books easier to collect.",
+  "context": "The Cedar Shelf Library closes its staffed pickup counter before the evening class ends.",
+  "ask": "Approve a six-week evening pickup pilot",
+  "decision_owner": "Library operations lead",
+  "decide_by": "2027-01-19",
+  "decision_mode": "approval",
+  "recommendation": "OPT-PILOT",
+  "options": [
+    {
+      "id": "OPT-PILOT",
+      "label": "Six-week pilot",
+      "description": "Open the exterior pickup counter on two evenings each week.",
+      "evidence_ids": ["E-01"]
+    },
+    {
+      "id": "OPT-CURRENT",
+      "label": "Current pickup hours",
+      "description": "Keep the existing staffed counter hours.",
+      "evidence_ids": ["E-02"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E-01",
+      "statement": "17 of 24 surveyed borrowers asked for one evening window.",
+      "source": "Borrower survey, question 3, 2026-12-03"
+    },
+    {
+      "id": "E-02",
+      "statement": "Four weeks of logs show spare pickup capacity before closing.",
+      "source": "Counter operations log, weeks 44 to 47"
+    }
+  ],
+  "blockers": [
+    {
+      "id": "B-01",
+      "description": "Confirm the evening staffing rota.",
+      "status": "open"
+    },
+    {
+      "id": "B-02",
+      "description": "Confirm access to the exterior counter.",
+      "status": "resolved"
+    }
+  ],
+  "limitations": [
+    {
+      "id": "L-01",
+      "description": "The borrower survey covers a single branch."
+    }
+  ]
+}

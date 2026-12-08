@@ -1,0 +1,43 @@
+{
+  "id": "skill-comparison",
+  "title": "One Pager Examples",
+  "right_title": "Oria connector",
+  "right_kind": "documented",
+  "story": {
+    "headline": ["Decision", "One-Pager"],
+    "description": "Put the decision, sources and open questions on one page for review.",
+    "result": {
+      "label": "Claude readiness check",
+      "value": "1 open blocker",
+      "detail": "Confirm the evening staffing rota."
+    },
+    "draft": {
+      "label": "Supplied decision pack",
+      "headline": "Library pickup pilot",
+      "rows": [
+        ["Decision owner", "Library operations lead"],
+        ["Decision due", "19 January 2027"],
+        ["Cited options", "Pilot or current hours"]
+      ],
+      "note": "The example retains the supplied option IDs and evidence."
+    },
+    "slide": {
+      "eyebrow": "Library pickup pilot / Approval request",
+      "headline": "Approve the evening pickup pilot",
+      "exhibit": {
+        "type": "summary",
+        "details": [
+          ["Recommendation", "Six-week pilot"],
+          ["Borrower survey", "17 of 24 asked for an evening window"],
+          ["Open blocker", "Confirm the evening staffing rota"]
+        ]
+      },
+      "note": "Source: synthetic borrower survey, question 3."
+    },
+    "flow": [
+      "Build the decision brief",
+      "Review the evidence and blocker",
+      "Export editable PowerPoint with Oria"
+    ]
+  }
+}

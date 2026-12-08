@@ -1,0 +1,7 @@
+{
+  "script": "skills/one-pager-readiness/scripts/check_readiness.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

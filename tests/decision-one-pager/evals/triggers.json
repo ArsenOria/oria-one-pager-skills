@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Build a one-pager from my project's decision pack and referenced sources.",
+    "Give me a one-page approval brief with the recorded recommendation and open blockers.",
+    "Format our two supplied options and evidence IDs as a decision one-pager."
+  ],
+  "should_not_trigger": [
+    "Check whether this one-pager is ready for approval and list its missing inputs.",
+    "Rank these options from their weighted criteria.",
+    "Make PowerPoint slides from this project dashboard."
+  ]
+}

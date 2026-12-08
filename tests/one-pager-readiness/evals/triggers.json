@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Check my one-pager pack for an owner, deadline and supported options.",
+    "Is this decision brief ready for human review, and are any blockers still open?",
+    "Flag missing evidence references in this selection one-pager."
+  ],
+  "should_not_trigger": [
+    "Write the decision one-pager from this input.",
+    "Propose a new recommendation for this initiative.",
+    "Audit the typography on our executive summary slide."
+  ]
+}

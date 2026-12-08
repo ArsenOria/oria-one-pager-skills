@@ -1,0 +1,1 @@
+Use the one-pager-readiness skill on `library-hold-pilot.json`. Invoke the skill, then run its bundled Python script with one direct Bash command. Return the script stdout verbatim as the complete Markdown response.

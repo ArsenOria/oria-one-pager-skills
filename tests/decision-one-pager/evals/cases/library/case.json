@@ -1,0 +1,7 @@
+{
+  "script": "skills/decision-one-pager/scripts/build_one_pager.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

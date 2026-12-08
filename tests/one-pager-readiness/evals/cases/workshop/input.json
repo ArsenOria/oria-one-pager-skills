@@ -1,0 +1,21 @@
+{
+  "project": "Workshop booking",
+  "objective": "Add a new training session within the current venue schedule.",
+  "context": "The North Court Studio has availability on two mornings.",
+  "ask": "Choose a morning for the first session",
+  "decision_owner": "Programme coordinator",
+  "decide_by": "2027-01-26",
+  "decision_mode": "selection",
+  "recommendation": null,
+  "options": [
+    {"id":"OPT-TUE","label":"Tuesday morning","description":"Use the room before the open studio.","evidence_ids":["E-TUE"]},
+    {"id":"OPT-THU","label":"Thursday morning","description":"Use the room before the materials workshop.","evidence_ids":["E-THU"]}
+  ],
+  "evidence": [
+    {"id":"E-TUE","statement":"The Tuesday slot is open until noon.","source":"Studio booking sheet, record T-17"},
+    {"id":"E-THU","statement":"The Thursday slot includes 20 seats.","source":"Studio booking sheet, record H-08"}
+  ],
+  "blockers": [
+    {"id":"B-ROOM","description":"Confirm floor access before opening.","status":"resolved"}
+  ]
+}
